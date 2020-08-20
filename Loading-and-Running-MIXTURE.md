@@ -8,3 +8,5 @@ Then you may upload the molecular signature. The MIXTURE library has two validat
 
 However, MIXTURE can be used with any molecular signatura. This home made molecular signature should be stored in a `data.matrix` or `data.frame` format with genes in rows and cell type profiles in columns. The gene ID or Gene names should be coded as `rownames` of the `data.matrix` or `data.frame`
 
+
+
