@@ -1,5 +1,5 @@
 We have already processed with MIXTURE all the TCGA tumor samples.
-TPM gene expression data where used to estimate immune cell proportions from the LM22 molecular signature [Neuman et al].
+TPM gene expression data where used to estimate immune cell proportions from the LM22 molecular signature [Newman et al.](http://www.nature.com/nmeth/journal/v12/n5/abs/nmeth.3337.html).
 
 They are stored as an RDS file. It holds a list with all the tumor types in each slot.
 ```
