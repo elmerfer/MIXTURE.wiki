@@ -9,4 +9,6 @@ mix <- readRDS("mixres_pancancer_tpm.RDS")
 names(mix)
 head(mix$ACC$Subjects)
 ```
+Please cite:
+Rocha, D.; García, I.A.; González Montoro, A.; Llera, A.; Prato, L.; Girotti, M.R.; Soria, G.; Fernández, E.A. Pan-Cancer Molecular Patterns and Biological Implications Associated with a Tumor-Specific Molecular Signature. Cells 2021, 10, 45. [https://doi.org/10.3390/cells10010045](https://doi.org/10.3390/cells10010045)
 
